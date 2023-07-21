@@ -1,0 +1,5 @@
+[Adblock Plus 2.0]
+! Version: 202307211135
+! -----------------------General advert blocking filters-----------------------!
+! *** nyt -  ***
+www.nytimes.com###complianceOverlay
